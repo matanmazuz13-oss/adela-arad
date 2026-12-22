@@ -1,0 +1,39 @@
+bedroom.jpg <- source-photos/airbnb/ab-07.jpg
+bed-wide.jpg <- source-photos/google/gh-07.jpg
+room.jpg <- source-photos/google/gh-02.jpg
+room-sofa.jpg <- source-photos/google/gh-29.jpg
+sofa.jpg <- source-photos/airbnb/ab-05.jpg
+kitchen.jpg <- source-photos/airbnb/ab-01.jpg
+cookies.jpg <- source-photos/google/gh-05.jpg
+balloons.jpg <- source-photos/facebook/fb-06.jpg
+bath.jpg <- source-photos/airbnb/ab-02.jpg
+bath-2.jpg <- source-photos/google/gh-40.jpg
+jacuzzi.jpg <- source-photos/airbnb/ab-03.jpg
+jacuzzi-tall.jpg <- source-photos/google/gh-04.jpg
+sink.jpg <- source-photos/airbnb/ab-06.jpg
+sink-tall.jpg <- source-photos/google/gh-30.jpg
+pool-window.jpg <- source-photos/airbnb/ab-09.jpg
+pool.jpg <- source-photos/google/gh-03.jpg
+terrace.jpg <- source-photos/instagram/ig-02-DRzIIwmDC-u-video.jpg
+breakfast-pool.jpg <- source-photos/google/gh-09.jpg
+pool-from-room.jpg <- source-photos/facebook/fb-03.jpg
+desert.jpg <- source-photos/instagram/ig-06-DOrE9vIjJwx.jpg
+sunset.jpg <- source-photos/instagram/ig-03-DOrFL4MjFv-.jpg
+yoga-sunset.jpg <- source-photos/instagram/ig-04-DOrE9vIjJwx.jpg
+drink-sunset.jpg <- source-photos/airbnb/ab-08.jpg
+coffee-desert.jpg <- source-photos/airbnb/ab-10.jpg
+breakfast-desert.jpg <- source-photos/instagram/ig-15-C4qb8egI-r-.jpg
+table-top.jpg <- source-photos/instagram/ig-09-C4qb8egI-r-.jpg
+cheese.jpg <- source-photos/instagram/ig-10-C4qb8egI-r-.jpg
+salad.jpg <- source-photos/instagram/ig-12-C4qb8egI-r-.jpg
+breakfast-dips.jpg <- source-photos/instagram/ig-14-C4qb8egI-r-.jpg
+fish-dinner.jpg <- source-photos/instagram/ig-16-C4qb8egI-r-.jpg
+breakfast-room.jpg <- source-photos/google/gh-01.jpg
+breakfast-table.jpg <- source-photos/facebook/fb-04.jpg
+breakfast-cart.jpg <- source-photos/facebook/fb-05.jpg
+cocktails.jpg <- source-photos/facebook/fb-10.jpg
+
+hero/ pool-window, drink-sunset, bedroom: crops of airbnb/ab-09, ab-08, ab-07, plus a "-tall" crop for portrait screens
+
+Not used: fb-01, fb-02, fb-07 (faces of real people), fb-08 (birthday cake), gh-33 and ig-13 (the terrace with the old wooden floor),
+ig-05, ig-07, ig-11, ig-17 (near repeats or weak pictures)
